@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPAWORLD — Получение UDID</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#070a12;color:#f5f7ff;font-family:Arial,sans-serif;display:grid;place-items:center;padding:22px}
+main{width:100%;max-width:440px;background:#101624;border:1px solid #202d43;border-radius:22px;padding:28px;box-shadow:0 0 70px #1265ff18}
+.logo{font-size:23px;font-weight:800;letter-spacing:1px}
+.logo span{color:#3985ff}
+.tag{color:#8b9bb5;font-size:13px;margin-top:8px}
+h1{font-size:27px;margin:35px 0 12px}
+p{color:#9ba9bf;line-height:1.55;font-size:14px}
+button{width:100%;border:0;border-radius:12px;padding:16px;background:#2878ff;color:white;font-size:16px;font-weight:700;cursor:pointer;margin-top:18px}
+button:disabled{opacity:.5}
+.steps{margin-top:27px;border-top:1px solid #263248;padding-top:18px}
+.step{display:flex;gap:12px;margin:15px 0;color:#aab7ca;font-size:14px;line-height:1.4}
+.num{width:25px;height:25px;flex-shrink:0;border-radius:50%;background:#1b3764;color:#6da5ff;display:grid;place-items:center}
+#status{margin-top:18px;font-size:13px;color:#8da9d4;line-height:1.5}
+.udid{word-break:break-all;color:#fff;background:#080e1a;padding:12px;border-radius:9px;margin-top:12px}
+a{color:#70aaff}
+</style>
+</head>
+<body>
+<main>
+ <div class="logo">iPA<span>WORLD</span></div>
+ <div class="tag">APPLE DEVICE IDENTIFICATION</div>
+ <h1>Получение UDID</h1>
+ <p>Узнайте уникальный идентификатор вашего iPhone или iPad за несколько простых шагов.</p>
+ <button id="start">Получить UDID</button>
+ <div id="status"></div>
+ <div class="steps">
+  <div class="step"><span class="num">1</span>Нажмите кнопку получения UDID.</div>
+  <div class="step"><span class="num">2</span>Установите профиль в настройках iPhone.</div>
+  <div class="step"><span class="num">3</span>Вернитесь в Safari — результат появится здесь.</div>
+ </div>
+</main>
+<script>
+document.getElementById('start').onclick=()=>{
+ document.getElementById('status').textContent=
+ 'Страница подготовлена. Подключение сервера получения UDID ещё настраивается.';
+};
+</script>
+</body>
+</html>
